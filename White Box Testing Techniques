@@ -1,0 +1,71 @@
+Expalin about different white box testing techniques with proper diagrams:
+
+White Box Testing techniques focus on testing the internal logic, code structure, and flow of a program.
+The main techniques are Statement Coverage, Branch Coverage, Path Coverage, and Condition Coverage.
+
+Key White Box Testing Techniques:
+
+Technique	                            What It Ensures	                                                            Example
+Statement Coverage	        Every line of code is executed at least once.	                      If a function has 10 statements, test cases must execute all 10.
+Branch Coverage       	Every possible branch (true/false decision) is executed.	              For an if-else, both the if and else paths must be tested.
+Path Coverage	            All possible paths through the program are executed.	                Covers combinations of decisions, e.g., nested if conditions.
+Condition Coverage	Each condition in a decision is tested for both true and false outcomes.	  For (A && B), test cases must cover A=true/false and B=true/false.
+
+
+Explanation with Diagrams
+
+Here’s a simplified visualization of the techniques:
+
+Statement Coverage
+
+Ensures all statements are executed.
+
+Diagram: Sequential flow where each block is highlighted once.
+
+Branch Coverage
+
+Ensures both outcomes of decisions are tested.
+
+Diagram: Decision node with arrows for true and false, both covered.
+
+Path Coverage
+
+Ensures all possible paths are tested.
+
+Diagram: Multiple branches converging, each path highlighted.
+
+Condition Coverage
+
+Ensures each condition in a complex decision is tested independently.
+
+Diagram: Decision node with multiple conditions, each toggled true/false.
+
+
+Why These Techniques Matter
+
+Improves test thoroughness by covering hidden logic errors.
+
+Detects unreachable code and redundant paths.
+
+Strengthens confidence in code quality before release.
+
+
+NOTE: I ATTACHED DIAGRAM HERE BELOW WITH THIS FILE.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
